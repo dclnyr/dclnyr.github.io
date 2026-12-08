@@ -1,1 +1,7 @@
+<% if ((!page.current || page.current === 1) && site.categories.length){ %>
+  <div class="home-folders">
+    <h2 class="home-folders-title">文章目录</h2>
+    <%- list_categories({ show_count: true, class: 'home-folder' }) %>
+  </div>
+<% } %>
 <%- partial('_partial/archive', {pagination: 2, index: true}) %>

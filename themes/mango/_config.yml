@@ -1,8 +1,8 @@
 # Header
 menu:
   Home: /
+  分类: /categories/
   Archives: /archives/
-  about: /about/
 rss: /atom.xml
 
 # Content

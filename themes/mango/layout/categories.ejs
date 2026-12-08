@@ -1,0 +1,13 @@
+<article class="article article-type-page" itemscope itemprop="blogPost">
+  <div class="article-inner">
+    <header class="article-header">
+      <h1 class="article-title" itemprop="name"><%= page.title %></h1>
+    </header>
+    <div class="article-entry" itemprop="articleBody">
+      <%- page.content %>
+      <div class="category-tree">
+        <%- list_categories({ show_count: true, class: 'category-tree' }) %>
+      </div>
+    </div>
+  </div>
+</article>
